@@ -16,7 +16,9 @@
 
     <br>
 
-    <p>Connectez-vous pour participer !</p>
 
+    <p>Pour vous inscrire, cliquez sur le lien ci-dessous :</p>
+    <a href="{{ route('events.show', $event->event_id) }}" style="display: inline-block; padding: 10px 20px; background-color: #4CAF50; color: white; text-decoration: none; border-radius: 5px;">
+        Voir l'événement
 </body>
 </html>
